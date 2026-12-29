@@ -20,7 +20,7 @@
 
         /* 헤더 / 네비게이션 */
         header {
-            display: flex; justify-content: space-between; align-items: center;
+            display: flex; justify-content: space-between; align-items: baseline;
             padding: 20px 10%; background: #fff; border-bottom: 1px solid #eee;
             position: sticky; top: 0; z-index: 100;
         }
@@ -28,26 +28,27 @@
         .logo img { display: block; height: 32px; width: auto; } /* 한글 상호(16px)의 2배 */
         .logo .corp-type { font-family: 'Malgun Gothic', sans-serif; font-size: 16px; font-weight: bold; letter-spacing: -1px; white-space: nowrap; color: #555; line-height: 1; position: relative; top: -2px; } /* 한글 아랫면을 심볼 밑면에 맞춤 */
         
+        nav { line-height: 1; position: relative; top: -2px; } /* 메뉴 아랫면을 심볼 밑면에 맞춤 */
         nav a { margin-left: 30px; font-weight: 600; color: #555; transition: color 0.2s; }
         nav a:hover { color: var(--sky-blue); }
 
         /* 휴대폰: 로고 아래에 메뉴를 한 줄로 배치 */
         @media (max-width: 640px) {
             header { flex-wrap: wrap; gap: 10px; padding: 14px 10%; }
-            nav { width: 100%; }
+            nav { width: 100%; top: 0; }
             nav a { margin-left: 0; margin-right: 24px; }
         }
 
         /* 메인 비주얼 배너 (로고 감성 반영) */
         .hero {
             background: linear-gradient(180deg, var(--primary-blue) 60%, #0B3961 100%);
-            color: #fff; padding: 46px 10%; text-align: left;
+            color: #fff; padding: 60px 10%; text-align: left;
             position: relative; overflow: hidden;
             border-bottom: 8px solid var(--sky-blue); /* 로고 하단 하늘색 포인트를 배너 하단에 적용 */
         }
-        .hero h1 { font-family: 'Montserrat', sans-serif; font-size: 54px; font-weight: 800; margin-bottom: 15px; letter-spacing: -1.5px; }
-        .hero h1 span { color: var(--sky-blue); }
-        .hero p { font-size: 18px; color: #E2F2FF; max-width: 700px; font-weight: 300; line-height: 1.7; }
+        .hero h1 { margin-bottom: 26px; line-height: 1; }
+        .hero h1 img { display: block; height: 47px; width: auto; }
+        .hero p { font-size: 18px; color: #E2F2FF; max-width: 700px; font-weight: 400; -webkit-text-stroke: 0.3px currentColor; line-height: 1.7; }
 
         /* 섹션 공통 */
         section { padding: 90px 10%; }
@@ -117,7 +118,7 @@
     </header>
 
     <div class="hero">
-        <h1>racks<span>.kr</span></h1>
+        <h1><img src="images/logo-white.png" alt="racks.kr" width="490" height="110"></h1>
         <p>자동화 설비 · 광학계 · 검사테이블 · 데모장비 주문제작 전문<br>랙스코리아(주)는 고객이 요구하는 정밀도와 안정성을 갖춘 최적의 맞춤형 장비를 설계 및 제작합니다.</p>
     </div>
 
